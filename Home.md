@@ -1,9 +1,4 @@
-Welcome to the hello-world wiki!
 
-
-<!DOCTYPE html>
-<html>
-  <head>
     <style>
       #map-canvas {
         width: 500px;
@@ -23,8 +18,3 @@ Welcome to the hello-world wiki!
   }
   	google.maps.event.addDomListener(window, 'load', initialize);
 </script>
-  </head>
-  <body>
-    <div id="map-canvas"></div>
-  </body>
-</html>
